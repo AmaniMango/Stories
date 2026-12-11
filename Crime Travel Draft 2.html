@@ -69,7 +69,7 @@ The two of you head off.]
 [[Check your guidebook-&gt;Guidebook]]
 (if:$checked_book is true and $grabbed_aluminum is false)[[[Search for aluminum-&gt;searchaluminum]]]
 (if:$has_screwdriver is false)[[[Search for a screwdriver-&gt;screwdriversearch]]]
-(if:$has_screwdriver is true)[(if:$grabbed_aluminum is true)[[[Fix the machine-&gt;Fixit]]]]</tw-passagedata><tw-passagedata pid="11" name="Guidebook" tags="" position="875,1250" size="100,100">&lt;img src= &quot;teabook.png&quot;&gt;
+(if:$has_screwdriver is true)[(if:$grabbed_aluminum is true)[[[Fix the machine-&gt;Fixit]]]]</tw-passagedata><tw-passagedata pid="11" name="Guidebook" tags="" position="875,1250" size="100,100">&lt;img src= &quot;teabook.png&quot; width =&quot; 300&quot;&gt;
 You check your guidebook. Surely there&#39;d be advice on repairing your time machine.
 Unfortunately, you need chronium. There is not a chance you&#39;ll be able to find enough to restart your machine, and the only way you&#39;ll be able to make them is via a risky procedure using aluminum that could result in a catastrophic explosion.
 You have no other options; seems like you&#39;ll have to risk it.(set:$checked_book to true)
